@@ -1,0 +1,6 @@
+{
+  "name": "PDF Table Extractor to Excel",
+  "description": "Extract quote and invoice table data from PDF/Images into editable sheets, exportable to Excel and CSV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
